@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            padding: 100px 50px;
+        }
+
+        .timeline-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline-line {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            right: 50px;
+            height: 4px;
+            background: linear-gradient(to right, #20b2aa 25%, #1e90ff 25%);
+            z-index: 1;
+        }
+
+        .timeline-items {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+            padding: 0 50px;
+        }
+
+        .timeline-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 250px;
+        }
+
+        .timeline-dot {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .timeline-item:nth-child(1) .timeline-dot {
+            background-color: #20b2aa;
+        }
+
+        .timeline-item:nth-child(2) .timeline-dot,
+        .timeline-item:nth-child(3) .timeline-dot,
+        .timeline-item:nth-child(4) .timeline-dot {
+            background-color: #1e90ff;
+        }
+
+        .timeline-year {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e90ff;
+            margin-bottom: 20px;
+        }
+
+        .timeline-item:nth-child(1) .timeline-year {
+            color: #20b2aa;
+        }
+
+        .timeline-description {
+            text-align: center;
+            color: #666666;
+            font-size: 15px;
+            line-height: 1.5;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <div class="timeline-container">
+        <div class="timeline-line"></div>
+        <div class="timeline-items">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1982</div>
+                <div class="timeline-description">
+                    Started as Medical<br>
+                    Representative at Bevit<br>
+                    Pharmaceuticals.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1987</div>
+                <div class="timeline-description">
+                    Promoted to Area<br>
+                    Manager, expanded<br>
+                    Karnataka operations.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1994</div>
+                <div class="timeline-description">
+                    Became Regional<br>
+                    Manager, led 25-member<br>
+                    team.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1998</div>
+                <div class="timeline-description">
+                    Assigned Maharashtra<br>
+                    region for business<br>
+                    expansion.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
